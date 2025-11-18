@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World News - Latest Breaking News from Around the Globe</title>
+    <meta name="description" content="Stay updated with the latest world news, breaking stories, and trending topics from around the globe.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">🌍 World News</h1>
+                <p class="tagline">Breaking News from Around the Globe</p>
+            </div>
+            <div class="header-meta">
+                <span id="lastUpdated" class="last-updated">Loading...</span>
+                <button id="refreshBtn" class="refresh-btn" title="Refresh news">
+                    <span class="refresh-icon">↻</span> Refresh
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><button class="nav-link active" data-category="all">All News</button></li>
+                <li><button class="nav-link" data-category="business">Business</button></li>
+                <li><button class="nav-link" data-category="technology">Technology</button></li>
+                <li><button class="nav-link" data-category="sports">Sports</button></li>
+                <li><button class="nav-link" data-category="entertainment">Entertainment</button></li>
+                <li><button class="nav-link" data-category="science">Science</button></li>
+                <li><button class="nav-link" data-category="health">Health</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Hot News Section -->
+            <section class="hot-news-section">
+                <h2 class="section-title">
+                    <span class="hot-badge">🔥 Hot News</span>
+                    <span class="section-subtitle">Top Stories Right Now</span>
+                </h2>
+                <div id="hotNewsGrid" class="hot-news-grid">
+                    <!-- Hot news cards will be inserted here -->
+                    <div class="loading">Loading hot news...</div>
+                </div>
+            </section>
+
+            <!-- Latest News Section -->
+            <section class="latest-news-section">
+                <h2 class="section-title">
+                    <span>Latest News</span>
+                    <span class="article-count" id="articleCount">0 articles</span>
+                </h2>
+                <div id="newsGrid" class="news-grid">
+                    <!-- News cards will be inserted here -->
+                    <div class="loading">Loading news...</div>
+                </div>
+            </section>
+
+            <!-- Load More Button -->
+            <div class="load-more-container" id="loadMoreContainer" style="display: none;">
+                <button id="loadMoreBtn" class="load-more-btn">Load More News</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 World News. All rights reserved.</p>
+            <p class="footer-note">News powered by <a href="https://newsapi.org" target="_blank">NewsAPI.org</a></p>
+        </div>
+    </footer>
+
+    <!-- Article Modal -->
+    <div id="articleModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
